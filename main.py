@@ -1,3 +1,4 @@
+
 # Main Program Using mymath Module
 
 import mymath
@@ -8,14 +9,17 @@ while True:
     print("2. Check Prime Number")
     print("3. Reverse Number")
     print("4. Exit")
+
     choice = input("Enter your choice: ")
 
     if choice == "4":
         print("Program closed.")
         break
+
     if choice not in ["1", "2", "3"]:
         print("Invalid choice. Try again.")
         continue
+
     try:
         num = int(input("Enter a number: "))
     except ValueError:
