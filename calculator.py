@@ -1,4 +1,3 @@
-
 # Simple Calculator
 
 def add(a, b):
