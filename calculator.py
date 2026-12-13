@@ -1,3 +1,4 @@
+
 # Simple Calculator
 
 def add(a, b):
@@ -14,6 +15,7 @@ def divide(a, b):
         return "Error! Cannot divide by zero."
     return a / b
 
+
 while True:
     print("\n===== SIMPLE CALCULATOR =====")
     print("1. Addition")
@@ -21,14 +23,17 @@ while True:
     print("3. Multiplication")
     print("4. Division")
     print("5. Exit")
+
     choice = input("Enter your choice: ")
 
     if choice == "5":
         print("Calculator closed. Goodbye!")
         break
+
     if choice not in ["1", "2", "3", "4"]:
         print("Invalid choice. Try again.")
         continue
+
     try:
         num1 = float(input("Enter first number: "))
         num2 = float(input("Enter second number: "))
